@@ -5,11 +5,11 @@
  * — tanpa auth, tanpa dependency (native fetch, Node 18+).
  *
  * Perintah:
- *   node shinigami_dl.js search "demon emperor"        # cari manga
- *   node shinigami_dl.js chapters <judul|id>           # daftar semua chapter
- *   node shinigami_dl.js download <judul|id> 1-10      # download range chapter
- *   node shinigami_dl.js download <judul|id> 951 latest# chapter tertentu
- *   node shinigami_dl.js download <judul|id>           # download SEMUA
+ *   node shinigami.js search "demon emperor"        # cari manga
+ *   node shinigami.js chapters <judul|id>           # daftar semua chapter
+ *   node shinigami.js download <judul|id> 1-10      # download range chapter
+ *   node shinigami.js download <judul|id> 951 latest# chapter tertentu
+ *   node shinigami.js download <judul|id>           # download SEMUA
  *
  * Opsi:
  *   --out <dir>    folder output (default ./manga)
