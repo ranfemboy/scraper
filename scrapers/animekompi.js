@@ -1,7 +1,8 @@
 /** Scraper Animekompi — anime terbaru, search, detail + episode */
 const { getHtml, clean } = require('./util');
 
-const BASE = 'https://animekompi.vip';
+// Domain bisa berubah (vip/zip/org) — override dengan env ANIMEKOMPI_BASE
+const BASE = process.env.ANIMEKOMPI_BASE || 'https://animekompi.vip';
 
 /** Anime terbaru di homepage */
 async function latest() {
